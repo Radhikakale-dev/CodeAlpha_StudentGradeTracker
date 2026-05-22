@@ -1,0 +1,24 @@
+====================================
+      AI CHATBOT STARTED
+====================================
+Bot: Hello! I am your AI Chatbot.
+Bot: Ask me anything.
+
+You: hii my name radhika
+Bot: Hi! Nice to meet you.
+
+You: how are you
+Bot: I am fine. Thank you!
+
+You: what is the time
+Bot: Current Time is: 10:46 am
+
+You: 50-25
+Bot: Answer = 25
+
+You: ohh thanku
+Bot: You're welcome!
+
+You: anyway what is your name
+Bot: My name is Java AI Chatbot.
+
